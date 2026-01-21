@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="OpenLibrary.Api/OpenLibrary.Api.csproj" Id="4d0ddd74-1d38-4751-af47-85da3942e8f7" />
+  <Project Path="OpenLibrary.Application/OpenLibrary.Application.csproj" />
+  <Project Path="OpenLibrary.Domain/OpenLibrary.Domain.csproj" />
+  <Project Path="OpenLibrary.Infrastructure/OpenLibrary.Infrastructure.csproj" />
+  <Project Path="OpenLibrary.IntegrationTests/OpenLibrary.IntegrationTests.csproj" />
+  <Project Path="OpenLibrary.UnitTests/OpenLibrary.UnitTests.csproj" />
+</Solution>
